@@ -2,6 +2,11 @@
 
 paths:
     pdf_dir: data/pdfs
+    chunks: data/chunks.json
 
 reader:
     min_chars: 30 # a page with less text than this is probably a scan
+
+chunker:
+    max_words: 180 # biggest chunk
+    overlap_words: 40 # words repeated from the previous chunk
