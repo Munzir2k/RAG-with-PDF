@@ -1,0 +1,28 @@
+# PyTorch with GPU support comes from PyTorch's own server
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+
+# Part 1: read PDFs and settings
+pymupdf==2.3
+pyyaml==6.0.5
+
+# Parts 3 and 8: embeddings and training (Part 9: reranking)
+sentence-transformers[train]==6.3.0
+numpy==2.4.6
+
+# Part 4: vector search
+faiss-cpu==1.16.1
+
+# Part 5: talk to the local LLM
+ollama==0.6.5
+
+# Part 7: charts for evaluation
+matplotlib==3.11.2
+
+# Part 9: keyword search
+rank-bm25==0.2.2
+
+# Part 10: chat interface
+streamlit==1.69.0
+
+-e .

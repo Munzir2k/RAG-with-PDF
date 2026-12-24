@@ -1,0 +1,14 @@
+# conda environment
+ragpdf/
+
+# your PDFs and the text taken from them
+data/
+
+# models and indexes from later parts
+models/
+index/
+
+# Python leftovers
+__pycache__/
+*.egg-info/
+.env

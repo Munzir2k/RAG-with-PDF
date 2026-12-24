@@ -1,0 +1,7 @@
+# @format
+
+paths:
+    pdf_dir: data/pdfs
+
+reader:
+    min_chars: 30 # a page with less text than this is probably a scan
